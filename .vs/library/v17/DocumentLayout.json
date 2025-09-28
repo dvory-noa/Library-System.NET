@@ -209,12 +209,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 13,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 14,
@@ -369,8 +365,7 @@
               "RelativeToolTip": "library\\Controllers\\UserController.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAYwGYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:50:38.974Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:50:38.974Z"
             },
             {
               "$type": "Document",
@@ -395,8 +390,7 @@
               "RelativeToolTip": "library\\Controllers\\AuthorController .cs",
               "ViewState": "AgIAADQAAAAAAAAAAAAkwEAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:44:59.688Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:44:59.688Z"
             },
             {
               "$type": "Document",
@@ -408,8 +402,7 @@
               "RelativeToolTip": "library\\Controllers\\AdminController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:44:58.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:44:58.755Z"
             },
             {
               "$type": "Document",
@@ -421,8 +414,7 @@
               "RelativeToolTip": "Service\\services\\UserServies.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:13:17.934Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:13:17.934Z"
             },
             {
               "$type": "Document",
@@ -446,8 +438,7 @@
               "RelativeToolTip": "Service\\Interfaces\\IserviesBook.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:12:29.779Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:12:29.779Z"
             },
             {
               "$type": "Document",
@@ -471,8 +462,7 @@
               "RelativeToolTip": "Repository\\Interfaces\\IRpository.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAEwA4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-19T16:03:41.081Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-19T16:03:41.081Z"
             },
             {
               "$type": "Document",
@@ -484,8 +474,7 @@
               "RelativeToolTip": "Repository\\Interfaces\\IBookRpository.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAArwAsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:10:43.158Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:10:43.158Z"
             },
             {
               "$type": "Document",
@@ -497,8 +486,7 @@
               "RelativeToolTip": "Service\\services\\AuthorServies .cs",
               "ViewState": "AgIAAB8AAAAAAAAAAAAewDcAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T12:08:27.244Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T12:08:27.244Z"
             },
             {
               "$type": "Document",
@@ -546,8 +534,7 @@
               "RelativeToolTip": "library\\Program.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T11:51:02.87Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-17T11:51:02.87Z"
             },
             {
               "$type": "Document",
@@ -676,8 +663,7 @@
               "RelativeToolTip": "Service\\services\\BookService.cs",
               "ViewState": "AgIAAEoAAAAAAAAAAAAqwFUAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-26T17:55:04.075Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-26T17:55:04.075Z"
             },
             {
               "$type": "Document",
@@ -689,8 +675,7 @@
               "RelativeToolTip": "Service\\MyMapper.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAuwBsAAABpAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-26T17:53:05.683Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-26T17:53:05.683Z"
             },
             {
               "$type": "Document",
@@ -702,8 +687,7 @@
               "RelativeToolTip": "Service\\Interfaces\\IServies.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAjwA0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-26T17:50:35.779Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-26T17:50:35.779Z"
             },
             {
               "$type": "Document",
@@ -715,8 +699,7 @@
               "RelativeToolTip": "Repository\\repositories\\BookRepository.cs",
               "ViewState": "AgIAAEcAAAAAAAAAAAAUwFAAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-19T16:24:31.152Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-19T16:24:31.152Z"
             },
             {
               "$type": "Document",
@@ -828,6 +811,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-05T16:55:36.062Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }
