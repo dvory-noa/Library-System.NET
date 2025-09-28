@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\common",
+    "\\common\\Dto",
+    "\\Repository\\Entities",
+    "\\Repository\\Interfaces",
+    "\\Repository\\repositories",
+    "\\Service\\Interfaces",
+    "\\Service\\obj",
+    "\\Service\\services"
+  ],
+  "SelectedNode": "\\common\\Dto\\AuthorDto.cs",
+  "PreviewInSolutionExplorer": false
+}

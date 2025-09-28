@@ -1,0 +1,34 @@
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\bin\Debug\net7.0\Mock.deps.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\bin\Debug\net7.0\Mock.runtimeconfig.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\bin\Debug\net7.0\Mock.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\bin\Debug\net7.0\Mock.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\bin\Debug\net7.0\Repository.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\bin\Debug\net7.0\Repository.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.csproj.AssemblyReference.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.GeneratedMSBuildEditorConfig.editorconfig
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.AssemblyInfoInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.AssemblyInfo.cs
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.csproj.CoreCompileInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.csproj.Up2Date
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\refint\Mock.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\Mock.genruntimeconfig.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Mock\obj\Debug\net7.0\ref\Mock.dll
+C:\AAA\c#++\Library\library\Mock\bin\Debug\net7.0\Mock.deps.json
+C:\AAA\c#++\Library\library\Mock\bin\Debug\net7.0\Mock.runtimeconfig.json
+C:\AAA\c#++\Library\library\Mock\bin\Debug\net7.0\Mock.dll
+C:\AAA\c#++\Library\library\Mock\bin\Debug\net7.0\Mock.pdb
+C:\AAA\c#++\Library\library\Mock\bin\Debug\net7.0\Repository.dll
+C:\AAA\c#++\Library\library\Mock\bin\Debug\net7.0\Repository.pdb
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.csproj.AssemblyReference.cache
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.GeneratedMSBuildEditorConfig.editorconfig
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.AssemblyInfoInputs.cache
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.AssemblyInfo.cs
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.csproj.CoreCompileInputs.cache
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.csproj.Up2Date
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.dll
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\refint\Mock.dll
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.pdb
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\Mock.genruntimeconfig.cache
+C:\AAA\c#++\Library\library\Mock\obj\Debug\net7.0\ref\Mock.dll
