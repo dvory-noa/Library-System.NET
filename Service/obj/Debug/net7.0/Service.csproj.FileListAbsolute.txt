@@ -1,0 +1,34 @@
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Service.deps.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Service.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Service.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Common.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Repository.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Common.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\bin\Debug\net7.0\Repository.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.csproj.AssemblyReference.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.AssemblyInfoInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.AssemblyInfo.cs
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.csproj.CoreCompileInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.csproj.Up2Date
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\refint\Service.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\Service.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Service\obj\Debug\net7.0\ref\Service.dll
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Service.deps.json
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Service.dll
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Service.pdb
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Common.dll
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Repository.dll
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Common.pdb
+C:\AAA\c#++\Library\library\Service\bin\Debug\net7.0\Repository.pdb
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.csproj.AssemblyReference.cache
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.AssemblyInfoInputs.cache
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.AssemblyInfo.cs
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.csproj.CoreCompileInputs.cache
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.csproj.Up2Date
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.dll
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\refint\Service.dll
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\Service.pdb
+C:\AAA\c#++\Library\library\Service\obj\Debug\net7.0\ref\Service.dll

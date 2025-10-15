@@ -1,0 +1,181 @@
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.csproj.AssemblyReference.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.GeneratedMSBuildEditorConfig.editorconfig
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.AssemblyInfoInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.AssemblyInfo.cs
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.csproj.CoreCompileInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.MvcApplicationPartsAssemblyInfo.cs
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.MvcApplicationPartsAssemblyInfo.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\appsettings.Development.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\appsettings.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\library.exe
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\library.deps.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\library.runtimeconfig.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\library.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\library.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\AutoMapper.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Azure.Core.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Azure.Identity.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.ObjectPool.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.Options.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.Primitives.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.OpenApi.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Drawing.Common.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Memory.Data.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Runtime.Caching.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Security.Permissions.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Text.Encodings.Web.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\System.Windows.Extensions.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\browser\lib\net7.0\System.Text.Encodings.Web.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Common.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Repository.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Service.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Service.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Common.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\bin\Debug\net7.0\Repository.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets.build.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets.development.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets\msbuild.library.Microsoft.AspNetCore.StaticWebAssets.props
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets\msbuild.build.library.props
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.library.props
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.library.props
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\staticwebassets.pack.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\scopedcss\bundle\library.styles.css
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.csproj.Up2Date
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\refint\library.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\library.genruntimeconfig.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\library\obj\Debug\net7.0\ref\library.dll
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.csproj.AssemblyReference.cache
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.GeneratedMSBuildEditorConfig.editorconfig
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.AssemblyInfoInputs.cache
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.AssemblyInfo.cs
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.csproj.CoreCompileInputs.cache
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.MvcApplicationPartsAssemblyInfo.cs
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.MvcApplicationPartsAssemblyInfo.cache
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\appsettings.Development.json
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\appsettings.json
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\library.staticwebassets.endpoints.json
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\library.exe
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\library.deps.json
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\library.runtimeconfig.json
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\library.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\library.pdb
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\AutoMapper.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Azure.Core.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Azure.Identity.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.ObjectPool.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.Options.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.Primitives.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Memory.Data.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Text.Encodings.Web.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\browser\lib\net7.0\System.Text.Encodings.Web.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Common.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Mock.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Repository.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Service.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Common.pdb
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Mock.pdb
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Repository.pdb
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Service.pdb
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\scopedcss\bundle\library.styles.css
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\staticwebassets.build.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\staticwebassets.development.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.csproj.Up2Date
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.dll
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\refint\library.dll
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.pdb
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\library.genruntimeconfig.cache
+C:\AAA\c#++\Library\library\library\obj\Debug\net7.0\ref\library.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Humanizer.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\AAA\c#++\Library\library\library\bin\Debug\net7.0\System.CodeDom.dll

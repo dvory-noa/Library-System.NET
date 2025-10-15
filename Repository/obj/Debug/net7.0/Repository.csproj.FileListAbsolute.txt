@@ -1,0 +1,24 @@
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\bin\Debug\net7.0\Repository.deps.json
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\bin\Debug\net7.0\Repository.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\bin\Debug\net7.0\Repository.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.csproj.AssemblyReference.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.AssemblyInfoInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.AssemblyInfo.cs
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.csproj.CoreCompileInputs.cache
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\refint\Repository.dll
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\Repository.pdb
+S:\הנדסאים תשפד\שנה ב\c#++\תלמידות\דבורי\Library\library\Repository\obj\Debug\net7.0\ref\Repository.dll
+C:\AAA\c#++\Library\library\Repository\bin\Debug\net7.0\Repository.deps.json
+C:\AAA\c#++\Library\library\Repository\bin\Debug\net7.0\Repository.dll
+C:\AAA\c#++\Library\library\Repository\bin\Debug\net7.0\Repository.pdb
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.csproj.AssemblyReference.cache
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.AssemblyInfoInputs.cache
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.AssemblyInfo.cs
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.csproj.CoreCompileInputs.cache
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.dll
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\refint\Repository.dll
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\Repository.pdb
+C:\AAA\c#++\Library\library\Repository\obj\Debug\net7.0\ref\Repository.dll
